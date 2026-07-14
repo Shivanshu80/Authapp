@@ -26,9 +26,7 @@ export class AuthService {
                             throw new UnauthorizedException('Invalid password');
                      }
                      const payload = { role: employee.role, name: employee.name };
-                     // TODO: Generate a JWT and return it here
-                     // instead of the user object
-                     return  {access_token: await this.jwtService.signAsync(payload, { secret: process.env.JWT_SECRET, expiresIn: '1h' })};
+                     return { access_token: await this.jwtService.signAsync(payload, { secret: process.env.JWT_SECRET, expiresIn: '1h' }) };
               }
        }
 

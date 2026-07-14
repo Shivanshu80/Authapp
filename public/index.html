@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AuthApp UI</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>AuthApp UI</h1>
+            <p>Register, log in, and call protected profile routes.</p>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Register</h2>
+                <form id="registerForm">
+                    <label>
+                        Name
+                        <input type="text" id="registerName" required />
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" id="registerEmail" required />
+                    </label>
+                    <label>
+                        Password
+                        <input type="password" id="registerPassword" required />
+                    </label>
+                    <label>
+                        Role
+                        <select id="registerRole" required>
+                            <option value="webdeveloper">Web Developer</option>
+                            <option value="appdeveloper">App Developer</option>
+                        </select>
+                    </label>
+                    <button type="submit">Register</button>
+                </form>
+            </section>
+
+            <section class="card">
+                <h2>Login</h2>
+                <form id="loginForm">
+                    <label>
+                        Email
+                        <input type="email" id="loginEmail" required />
+                    </label>
+                    <label>
+                        Password
+                        <input type="password" id="loginPassword" required />
+                    </label>
+                    <button type="submit">Login</button>
+                </form>
+            </section>
+
+            <section class="card">
+                <h2>Profile Access</h2>
+                <div class="button-row">
+                    <button id="webProfileBtn" type="button">Get Web Profile</button>
+                    <button id="appProfileBtn" type="button">Get App Profile</button>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Result</h2>
+                <div id="result" class="result">No action yet.</div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>

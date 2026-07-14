@@ -9,6 +9,4 @@ import { JwtModule } from '@nestjs/jwt';
   controllers: [AuthController],
   providers: [AuthService]
 })
-export class AuthModule { constructor() {
-    console.log('JWT_SECRET:', process.env.JWT_SECRET);
-  } }
+export class AuthModule { }

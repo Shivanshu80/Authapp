@@ -27,7 +27,7 @@ export class AuthController {
 
     @UseGuards(AuthGuard)
     @Roles(Role.WEB)          
-    @Get('webofile')
+    @Get('webprofile')
     getwebProfile(@Request() req): any {
         console.log('req.user:', req.user); // Log the user object to verify it's being set correctly
         return req.user;
